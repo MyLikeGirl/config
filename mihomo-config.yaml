@@ -441,6 +441,7 @@ proxy-groups:
   - name: selfHost
     type: select
     proxies:
+      - DIRECT
       - 🚀 节点选择
       - 🇭🇰 香港节点
       - 🇨🇳 台湾节点
@@ -450,7 +451,6 @@ proxy-groups:
       - 🇰🇷 韩国节点
       - 🚀 手动切换
       - 自建
-      - DIRECT
   - name: 📈 IBKR
     type: select
     proxies:
