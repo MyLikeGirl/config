@@ -28,7 +28,7 @@ rule-providers:
     type: http
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/selfHost.list
+    url: https://raw.githubusercontent.com/MyLikeGirl/config/refs/heads/main/selfHost.list
     path: ./rule-providers/selfHost.list
     interval: 86400
   YouTube:
