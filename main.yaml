@@ -1,0 +1,815 @@
+# Generated from rule.ini for OpenClash / Mihomo Meta.
+# Put this file in the same directory as the rule-providers directory.
+
+mixed-port: 7890
+allow-lan: true
+mode: rule
+log-level: info
+ipv6: true
+unified-delay: true
+tcp-concurrent: true
+find-process-mode: strict
+global-client-fingerprint: chrome
+external-controller: 0.0.0.0:9090
+
+# Add subscription nodes here, or add a proxy-providers section for OpenClash
+# to merge. Region groups below discover imported nodes with include-all.
+proxies: []
+
+proxy-providers:
+  subscription:
+    type: http
+    url: ""
+    interval: 86400
+    path: ./proxy-providers/subscription.yaml
+
+rule-providers:
+  selfHost:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/selfHost.list
+    path: ./rule-providers/selfHost.list
+    interval: 86400
+  YouTube:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTube/YouTube.list
+    path: ./rule-providers/YouTube.list
+    interval: 86400
+  BiliBili:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.list
+    path: ./rule-providers/BiliBili.list
+    interval: 86400
+  BiliBiliIntl:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBiliIntl/BiliBiliIntl.list
+    path: ./rule-providers/BiliBiliIntl.list
+    interval: 86400
+  Bahamut:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bahamut/Bahamut.list
+    path: ./rule-providers/Bahamut.list
+    interval: 86400
+  Gemini:
+    type: http
+    behavior: classical
+    format: yaml
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
+    path: ./rule-providers/Gemini.yaml
+    interval: 86400
+  Google:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.list
+    path: ./rule-providers/Google.list
+    interval: 86400
+  GoogleFCM:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GoogleFCM/GoogleFCM.list
+    path: ./rule-providers/GoogleFCM.list
+    interval: 86400
+  Bing:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bing/Bing.list
+    path: ./rule-providers/Bing.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.list
+    path: ./rule-providers/Microsoft.list
+    interval: 86400
+  iCloud:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/iCloud/iCloud.list
+    path: ./rule-providers/iCloud.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple.list
+    path: ./rule-providers/Apple.list
+    interval: 86400
+  Spotify:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.list
+    path: ./rule-providers/Spotify.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.list
+    path: ./rule-providers/Telegram.list
+    interval: 86400
+  Github:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.list
+    path: ./rule-providers/Github.list
+    interval: 86400
+  OpenAi:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list
+    path: ./rule-providers/OpenAi.list
+    interval: 86400
+  Claude:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list
+    path: ./rule-providers/Claude.list
+    interval: 86400
+  Nintendo:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.list
+    path: ./rule-providers/Nintendo.list
+    interval: 86400
+  TikTok:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/TikTok/TikTok.list
+    path: ./rule-providers/TikTok.list
+    interval: 86400
+  Twitter:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitter/Twitter.list
+    path: ./rule-providers/Twitter.list
+    interval: 86400
+  Instagram-Facebook:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Facebook/Facebook.list
+    path: ./rule-providers/Instagram-Facebook.list
+    interval: 86400
+  Instagram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Instagram/Instagram.list
+    path: ./rule-providers/Instagram.list
+    interval: 86400
+  Threads:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Threads/Threads.list
+    path: ./rule-providers/Threads.list
+    interval: 86400
+  PayPal:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PayPal/PayPal.list
+    path: ./rule-providers/PayPal.list
+    interval: 86400
+  Epic:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.list
+    path: ./rule-providers/Epic.list
+    interval: 86400
+  Steam:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.list
+    path: ./rule-providers/Steam.list
+    interval: 86400
+  Game:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Game/Game.list
+    path: ./rule-providers/Game.list
+    interval: 86400
+  Speedtest:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list
+    path: ./rule-providers/Speedtest.list
+    interval: 86400
+  GlobalMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia.list
+    path: ./rule-providers/GlobalMedia.list
+    interval: 86400
+  Proxy:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy.list
+    path: ./rule-providers/Proxy.list
+    interval: 86400
+  BlockHttpDNS:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BlockHttpDNS/BlockHttpDNS.list
+    path: ./rule-providers/BlockHttpDNS.list
+    interval: 86400
+  Lan:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list
+    path: ./rule-providers/Lan.list
+    interval: 86400
+  IBKR:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/IBKR/IBKR.list
+    path: ./rule-providers/IBKR.list
+    interval: 86400
+  Binance:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/Binance/Binance.list
+    path: ./rule-providers/Binance.list
+    interval: 86400
+  Huobi:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/Huobi/Huobi.list
+    path: ./rule-providers/Huobi.list
+    interval: 86400
+  OKX:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/OKX/OKX.list
+    path: ./rule-providers/OKX.list
+    interval: 86400
+  Bybit:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/Bybit/Bybit.list
+    path: ./rule-providers/Bybit.list
+    interval: 86400
+  Coinbase:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/Coinbase/Coinbase.list
+    path: ./rule-providers/Coinbase.list
+    interval: 86400
+  Trading:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/include-nan/linux_cmd/master/rule/Clash/Trading/Trading.list
+    path: ./rule-providers/Trading.list
+    interval: 86400
+
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🇵🇭 菲律宾
+      - 🇬🇧 英国节点
+      - 🇫🇷 法国节点
+      - 🇩🇪 德国节点
+      - 🇨🇦 加拿大
+      - 🇦🇺 澳大利亚
+      - 🇮🇳 印度节点
+      - 🇹🇷 土耳其
+      - 🇷🇺 俄罗斯
+      - 自建
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🇭🇰 香港节点
+    type: select
+    include-all: true
+    filter: "香港|HK|Hong Kong"
+  - name: 🇨🇳 台湾节点
+    type: select
+    include-all: true
+    filter: "台湾|TW|Taiwan"
+  - name: 📺 哔哩哔哩
+    type: select
+    proxies:
+      - ✅ 全球直连
+      - 🇨🇳 台湾节点
+      - 🇭🇰 香港节点
+  - name: 📹 YouTube
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 手动切换
+  - name: ✅ Google
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 手动切换
+  - name: Ⓜ️ Microsoft
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 手动切换
+      - DIRECT
+  - name: Ⓜ️ Bing
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🍎 iCloud
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+  - name: 🍎 Apple
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+  - name: 🎶 Spotify
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇵🇭 菲律宾
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 📲 Telegram
+    type: select
+    proxies:
+      - 🚀 节点选择      
+      - 🇸🇬 狮城节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇰🇷 韩国节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+  - name: 📺 Bahamut
+    type: select
+    proxies:
+      - 🇨🇳 台湾节点
+      - 🚀 节点选择
+  - name: selfHost
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - 自建
+      - DIRECT
+  - name: 📈 IBKR
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 Binance
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 Huobi
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 OKX
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 Bybit
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 💰 Coinbase
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 📈 交易软件
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🌍 Github
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+  - name: ✅ Gemini
+    type: select
+    proxies:
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 节点选择
+  - name: 🌍 OpenAi
+    type: select
+    proxies:
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 自建
+      - 🚀 节点选择
+  - name: 🌍 Claude
+    type: select
+    proxies:
+      - 🇺🇲 美国节点
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 🚀 节点选择
+  - name: 🎮 Nintendo
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🕊️ Twitter
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 📲 Instagram
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 📲 TikTok
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+  - name: 💵 PayPal
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🚀 Speedtest
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇬🇧 英国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+      - DIRECT
+  - name: 🎮 Steam
+    type: select
+    include-all: true
+    filter: "G-"
+    proxies:
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇰🇷 韩国节点
+      - 🇹🇷 土耳其
+      - 🚀 节点选择
+      - DIRECT
+  - name: 🎮 Epic
+    type: select
+    include-all: true
+    filter: "G-"
+    proxies:
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇰🇷 韩国节点
+      - 🇹🇷 土耳其
+      - 🚀 节点选择
+      - DIRECT
+  - name: 🎮 游戏平台
+    type: select
+    include-all: true
+    filter: "G-"
+    proxies:
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇰🇷 韩国节点
+      - 🇹🇷 土耳其
+      - 🚀 节点选择
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - DIRECT
+      - 🇭🇰 香港节点
+      - 🇨🇳 台湾节点
+      - 🇸🇬 狮城节点
+      - 🇯🇵 日本节点
+      - 🇺🇲 美国节点
+      - 🇰🇷 韩国节点
+      - 🚀 手动切换
+  - name: ⛔ BlockHttpDNS
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+      - 🚀 节点选择
+  - name: ✅ 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - 🚀 手动切换
+  - name: 🇯🇵 日本节点
+    type: select
+    include-all: true
+    filter: "日本|JP|Japan"
+  - name: 🇺🇲 美国节点
+    type: select
+    include-all: true
+    filter: "美国|US|United States|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥"
+  - name: 🇸🇬 狮城节点
+    type: select
+    include-all: true
+    filter: "新加坡|SG|Singapore"
+  - name: 🇰🇷 韩国节点
+    type: select
+    include-all: true
+    filter: "KR|Korea|KOR|首尔|韩"
+  - name: 🇵🇭 菲律宾
+    type: select
+    include-all: true
+    filter: "PH|菲律宾"
+  - name: 🇬🇧 英国节点
+    type: select
+    include-all: true
+    filter: "UK|England|United Kingdom|英国|英|伦敦"
+  - name: 🇫🇷 法国节点
+    type: select
+    include-all: true
+    filter: "FR|France|Paris|法国|法|巴黎"
+  - name: 🇦🇺 澳大利亚
+    type: select
+    include-all: true
+    filter: "AU|Australia|Sydney|澳大利亚|澳洲|悉尼"
+  - name: 🇹🇷 土耳其
+    type: select
+    include-all: true
+    filter: "Argentina|土耳其|阿根廷"
+  - name: 🇮🇳 印度节点
+    type: select
+    include-all: true
+    filter: "印度|India"
+  - name: 🇨🇦 加拿大
+    type: select
+    include-all: true
+    filter: "Canada|Toronto|Montreal|Vancouver|加拿大|蒙特利尔|温哥华|楓葉|枫叶"
+  - name: 🇩🇪 德国节点
+    type: select
+    include-all: true
+    filter: "DE|Germany|德|德国"
+  - name: 🇷🇺 俄罗斯
+    type: select
+    include-all: true
+    filter: "RU|Russia|俄|俄罗斯"
+  - name: 自建
+    type: select
+    include-all: true
+    filter: "self|自建|own"
+  - name: 🚀 手动切换
+    type: select
+    include-all: true
+    filter: ".*"
+
+rules:
+  - RULE-SET,selfHost,selfHost
+  - RULE-SET,IBKR,📈 IBKR
+  - RULE-SET,Binance,💰 Binance
+  - RULE-SET,Huobi,💰 Huobi
+  - RULE-SET,OKX,💰 OKX
+  - RULE-SET,Bybit,💰 Bybit
+  - RULE-SET,Coinbase,💰 Coinbase
+  - RULE-SET,Trading,📈 交易软件
+  - RULE-SET,YouTube,📹 YouTube
+  - RULE-SET,BiliBili,📺 哔哩哔哩
+  - RULE-SET,BiliBiliIntl,📺 哔哩哔哩
+  - RULE-SET,Bahamut,📺 Bahamut
+  - RULE-SET,Gemini,✅ Gemini
+  - RULE-SET,Google,✅ Google
+  - RULE-SET,GoogleFCM,✅ Google
+  - RULE-SET,Bing,Ⓜ️ Bing
+  - RULE-SET,Microsoft,Ⓜ️ Microsoft
+  - RULE-SET,iCloud,🍎 iCloud
+  - RULE-SET,Apple,🍎 Apple
+  - RULE-SET,Spotify,🎶 Spotify
+  - RULE-SET,Telegram,📲 Telegram
+  - RULE-SET,Github,🌍 Github
+  - RULE-SET,OpenAi,🌍 OpenAi
+  - RULE-SET,Claude,🌍 Claude
+  - RULE-SET,Nintendo,🎮 Nintendo
+  - RULE-SET,TikTok,📲 TikTok
+  - RULE-SET,Twitter,🕊️ Twitter
+  - RULE-SET,Instagram-Facebook,📲 Instagram
+  - RULE-SET,Instagram,📲 Instagram
+  - RULE-SET,Threads,📲 Instagram
+  - RULE-SET,PayPal,💵 PayPal
+  - RULE-SET,Epic,🎮 Epic
+  - RULE-SET,Steam,🎮 Steam
+  - RULE-SET,Game,🎮 游戏平台
+  - RULE-SET,Speedtest,🚀 Speedtest
+  - RULE-SET,GlobalMedia,🌍 国外媒体
+  - RULE-SET,Proxy,🚀 节点选择
+  - RULE-SET,BlockHttpDNS,⛔ BlockHttpDNS
+  - RULE-SET,Lan,✅ 全球直连
+  - GEOIP,CN,✅ 全球直连
+  - MATCH,🐟 漏网之鱼
